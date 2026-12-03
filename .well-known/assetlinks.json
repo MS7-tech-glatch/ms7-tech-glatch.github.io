@@ -1,0 +1,8 @@
+[{
+      "relation": ["delegate_permission/common.handle_all_urls"],
+      "target": {
+        "namespace": "android_app",
+        "package_name": "io.github.ms7_tech_glatch.twa",
+        "sha256_cert_fingerprints": ["06:EE:71:45:88:5B:4A:E6:C9:80:E2:01:F8:30:84:88:DE:52:DB:F6:40:B4:0B:39:71:62:05:56:0B:4D:6F:24"]
+      }
+    }]
