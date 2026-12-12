@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://ms7-tech-glatch.github.io/sitemap.xml
